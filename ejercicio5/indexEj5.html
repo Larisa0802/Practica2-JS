@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/ejercicio5/css/estilos.css">
+    <title>Ej5</title>
+</head>
+<body>
+    <main id="app">
+        <h1>Votación de Delegado y Subdelegado</h1>
+
+        <h2>Delegado: </h2>
+        <div id="votacion-delegado">
+            <p>Elige a 1 de los 3 candidatos:</p>
+            <button onclick="registrarVoto('delegado', 'Ana Martínez')">Candidato 1</button>
+            <button onclick="registrarVoto('delegado', 'Miguel López')">Candidato 2</button>
+            <button onclick="registrarVoto('delegado', 'Pablo Castillo')">Candidato 3</button>
+        </div>
+        
+        <h2>Subdelegado: </h2>
+        <div id="votacion-subdelegado">
+            <p>Elige a 1 de los 3 candidatos:</p>
+            <button onclick="registrarVoto('subdelegado', 'Luis Gómez')">Candidato 1</button>
+            <button onclick="registrarVoto('subdelegado', 'Sofía Torres')">Candidato 2</button>
+            <button onclick="registrarVoto('subdelegado', 'Elena Navarro')">Candidato 3</button>
+        </div>
+
+        <h3>Resultados:</h3>
+        <div id="resultados">
+            <p id="resultados-delegado"></p>
+            <p id="resultados-subdelegado"></p>
+        </div>
+
+        <button id="finalizar" onclick="mostrarResultados()">Finalizar votación</button>
+    </main>
+    <script src="ejercicio5.js"></script>
+</body>
+</html>
